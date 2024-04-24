@@ -1,6 +1,6 @@
 Welcome to the DSA3101-Project wiki! Presented to you by team William and George (W&G).
 
-<img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/d3bf5e88-b2b8-4592-9d84-76eda7b4977c" width="200">
+<img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/d3bf5e88-b2b8-4592-9d84-76eda7b4977c" width="300">
 
 # **Introduction**
 With just a handful of leisure companies in a small country like Singapore, it is essential that the companies remain competitive within the industry. To do so, companies adopt different marketing strategies to increase exposure of their products, attracting more customers and hence increasing the company's sales.
@@ -22,19 +22,26 @@ List of attractions:
 |S.E.A. Aquarium         | No              |
 |Singapore Flyer         | No              |           
 
-A single attraction ticket would allow users to go to one attraction. For example, a single attraction ticket of Singapore Cable Car with a ticket cost of $30 
+The attractions listed are those considered for bundling. In a bundle launched by MFLG, the bundle can be with another MFLG attraction, or partnered with a competitor's attraction. Our project explores bundling of two attractions, which would allow users to go to both attractions with just one purchase at a discounted price.
 
-A bundle of two attractions would allow users to go to both attractions with just one purchase. For example, through MFLG's official website, customers can purchase a bundle for Singapore Cable Car and Madame Tussauds at $54. This is a cheaper and better option for customers, who would have to pay a total of 
-
-For example, a bundle of two tickets for Singapore Cable Car and Wings of Time would allow the users to go for both attractions. To incentivize people to opt for bundles, they would have to cost less than the sum of the cost of two individual attractions.
-
-If Singapore Cable Car costs $30 and Wings of Time costs $25 then the bundle should cost less than or equal to $55 for the bundle to be considered good.
+For example, through MFLG's official website, customers can purchase a bundle for Singapore Cable Car and Madame Tussauds at $54. This is a cheaper and better option for customers, who would have to pay a total of $66 when tickets for the two attractions are purchased separately. To incentivize people to opt for bundles, the bundles cost less than the sum of the cost of two individual attractions, offering customers the same experience at a discounted price. 
 
 # Motivation for Bundling
 * For customers
 1. Bundling attraction offers incredible value
-1. Convenient way to enjoy variety of experiences
+2. Convenient way to enjoy variety of experiences
 * For company
 1. Boosting transaction frequency
-1. Improve revenue by making people spend more
-1. Boost popularity of lower performing attraction by bundling with other popular attractions
+2. Improve revenue by making people spend more
+3. Boost popularity of lower performing attraction by bundling with other popular attractions
+
+# **W&G Price Clarity** <img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/0bc33377-84b3-4f90-8608-a4002923ee03" width="70">
+
+# What is W&G Price Clarity?
+Our web-application has the following tabs:
+1. Overview
+2. Generate Best Bundle
+3. Explore Bundle Prices
+4. Popularity Analysis
+
+With these features, the sales team are presented with informative graphics on the performance of the company's products and analyse their current standings relative to other products on the market. 

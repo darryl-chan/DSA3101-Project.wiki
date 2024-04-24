@@ -35,7 +35,8 @@ For example, through MFLG's official website, customers can purchase a bundle fo
 2. Improve revenue by making people spend more
 3. Boost popularity of lower performing attraction by bundling with other popular attractions
 
-# **W&G Price Clarity** <img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/0bc33377-84b3-4f90-8608-a4002923ee03" width="150">
+# **W&G Price Clarity** 
+<img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/0bc33377-84b3-4f90-8608-a4002923ee03" width="150">
 
 # What is W&G Price Clarity?
 Our web-application has the following tabs:

@@ -27,10 +27,10 @@ The attractions listed are those considered for bundling. In a bundle launched b
 For example, through MFLG's official website, customers can purchase a bundle for Singapore Cable Car and Madame Tussauds at $54. This is a cheaper and better option for customers, who would have to pay a total of $66 when tickets for the two attractions are purchased separately. To incentivize people to opt for bundles, the bundles cost less than the sum of the cost of two individual attractions, offering customers the same experience at a discounted price. 
 
 ## Motivation for Bundling
-* For customers
+### For customers
 1. Bundling attraction offers incredible value
 2. Convenient way to enjoy variety of experiences
-* For company
+### For company
 1. Boosting transaction frequency
 2. Improve revenue by making people spend more
 3. Boost popularity of lower performing attraction by bundling with other popular attractions

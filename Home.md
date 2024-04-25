@@ -45,4 +45,10 @@ Our web-application has the following tabs:
 3. Explore Bundle Prices
 4. Popularity Analysis
 
-With these features, the sales team are presented with informative graphics on the performance of the company's products and analyse their current standings relative to other products on the market. 
+With these features, the sales team are presented with informative graphics on the performance of the company's products and analyse their current standings relative to other products on the market. Do follow our [README for our web-application](https://github.com/darryl-chan/DSA3101-Project) to test out our product!
+
+# **What's next?**
+As Singapore's tourism sector continues to grow, companies must offer attractive deals to remain competitive in the market. Some potential ways we can expand our project are
+- Bundling for more than 2 attractions
+- Partnering with hotels to increase exposure of MFLG attractions
+

@@ -8,7 +8,7 @@ With just a handful of leisure companies in a small country like Singapore, it i
 One common strategy adopted by leisure companies is bundling. As the name suggests, bundling involves grouping multiple attractions together as a bundle package, then selling this package at an attractive price point to attract more customers. This approach is utilized by one of the key industry players in Singapore's leisure and tourism industry - Mount Faber Leisure Group (MFLG). MFLG owns various tourist attractions in Singapore, with the Cable Car as their flagship product. To boost revenue and market share, the sales team at Mount Faber Leisure Group (MFLG) can leverage on bundling attractions together to boost visibility of less popular attractions while improving their revenue and also provides the user with comprehensive statistics of own and competitor’s products. With this, our team begun the drafting and construction of our web-application - W&G Price Clarity. 
 
 
-# Bundling
+## Bundling
 
 List of attractions:
 | Attractions            | MFLG attraction |
@@ -26,7 +26,7 @@ The attractions listed are those considered for bundling. In a bundle launched b
 
 For example, through MFLG's official website, customers can purchase a bundle for Singapore Cable Car and Madame Tussauds at $54. This is a cheaper and better option for customers, who would have to pay a total of $66 when tickets for the two attractions are purchased separately. To incentivize people to opt for bundles, the bundles cost less than the sum of the cost of two individual attractions, offering customers the same experience at a discounted price. 
 
-# Motivation for Bundling
+## Motivation for Bundling
 * For customers
 1. Bundling attraction offers incredible value
 2. Convenient way to enjoy variety of experiences
@@ -38,7 +38,7 @@ For example, through MFLG's official website, customers can purchase a bundle fo
 # **W&G Price Clarity** 
 <img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/0bc33377-84b3-4f90-8608-a4002923ee03" width="150">
 
-# What is W&G Price Clarity?
+## What is W&G Price Clarity?
 Our web-application has the following tabs:
 1. Overview
 2. Generate Best Bundle

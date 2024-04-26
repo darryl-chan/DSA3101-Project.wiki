@@ -1,6 +1,6 @@
 Welcome to the DSA3101-Project wiki! Presented to you by team William and George (W&G).
 
-<img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/d3bf5e88-b2b8-4592-9d84-76eda7b4977c" width="300">
+<img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/13b3f07f-e5db-4c86-b28a-82dbf130b142" width="300">
 
 # **Introduction**
 With just a handful of leisure companies in a small country like Singapore, it is essential that the companies remain competitive within the industry. To do so, companies adopt different marketing strategies to increase exposure of their products, attracting more customers and hence increasing the company's sales.

@@ -7,6 +7,17 @@ With just a handful of leisure companies in a small country like Singapore, it i
 
 One common strategy adopted by leisure companies is bundling. As the name suggests, bundling involves grouping multiple attractions together as a bundle package, then selling this package at an attractive price point to attract more customers. This approach is utilized by one of the key industry players in Singapore's leisure and tourism industry - Mount Faber Leisure Group (MFLG). MFLG owns various tourist attractions in Singapore, with the Cable Car as their flagship product. To boost revenue and market share, the sales team at Mount Faber Leisure Group (MFLG) can leverage on bundling attractions together to boost visibility of less popular attractions while improving their revenue and also provides the user with comprehensive statistics of own and competitor’s products. With this, our team begun the drafting and construction of our web-application - W&G Price Clarity. 
 
+# **W&G Price Clarity** 
+<img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/0bc33377-84b3-4f90-8608-a4002923ee03" width="150">
+
+## What is W&G Price Clarity?
+Our web-application has the following tabs:
+1. Overview
+2. Generate Best Bundle
+3. Explore Bundle Prices
+4. Popularity Analysis
+
+With these features, the sales team are presented with informative graphics on the performance of the company's products and analyse their current standings relative to other products on the market. Do follow our [README for our web-application](https://github.com/darryl-chan/DSA3101-Project) to test out our product!
 
 ## Bundling
 
@@ -34,18 +45,6 @@ For example, through MFLG's official website, customers can purchase a bundle fo
 1. Boosting transaction frequency
 2. Improve revenue by making people spend more
 3. Boost popularity of lower performing attraction by bundling with other popular attractions
-
-# **W&G Price Clarity** 
-<img src="https://github.com/darryl-chan/DSA3101-Project/assets/156646504/0bc33377-84b3-4f90-8608-a4002923ee03" width="150">
-
-## What is W&G Price Clarity?
-Our web-application has the following tabs:
-1. Overview
-2. Generate Best Bundle
-3. Explore Bundle Prices
-4. Popularity Analysis
-
-With these features, the sales team are presented with informative graphics on the performance of the company's products and analyse their current standings relative to other products on the market. Do follow our [README for our web-application](https://github.com/darryl-chan/DSA3101-Project) to test out our product!
 
 # **What's next?**
 As Singapore's tourism sector continues to grow, companies must offer attractive deals to remain competitive in the market. Some potential ways we can expand our project are

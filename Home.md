@@ -17,6 +17,8 @@ Our web-application has the following tabs:
 3. Explore Bundle Prices
 4. Popularity Analysis
 
+Following analysis of data we acquired, we decided to split the data into two different time periods - peak and off-peak season. Peak season is defined as the period during the holidays, more specifically in June and December, and the other months are considered as off-peak. The data displayed in our web-application all fall within the peak period. This is with the exclusion of the where users can choose to customise and observe the revenue generated for both peak and off-peak seasons.
+
 With these features, the sales team are presented with informative graphics on the performance of the company's products and analyse their current standings relative to other products on the market. Do follow our [README for our web-application](https://github.com/darryl-chan/DSA3101-Project) to test out our product!
 
 ## Bundling
@@ -50,4 +52,5 @@ For example, through MFLG's official website, customers can purchase a bundle fo
 As Singapore's tourism sector continues to grow, companies must offer attractive deals to remain competitive in the market. Some potential ways we can expand our project are
 - Bundling for more than 2 attractions
 - Partnering with hotels to increase exposure of MFLG attractions
+- Information for off-peak seasons included and displayed
 
